@@ -1,0 +1,7 @@
+# _*. ----
+. image::apt install git curl php openssh-server -y[cd ZPhisher]
+. ----
+*_----
++. +
+----
+Welcome to the Snow wiki!
